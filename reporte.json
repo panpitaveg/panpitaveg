@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-11-28T19:38+00:00",
+  "generado": "2026-11-29T01:05+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -913,7 +913,7 @@
       "titulo": " SERVICIO DE COFFE BREAK POR UN PERIODO DE 1 MES O 10 COFFE BREAK, DEPARTAMENTO DE SECRETARIA MUNICIPAL, SEGUN OS 155899 (A.T.A)",
       "monto": 1000000,
       "dias": 0,
-      "cierre": "2026-11-28",
+      "cierre": "2026-11-29",
       "keyword": "COFFE",
       "ofertas_actuales": 0,
       "region": "Región de Atacama ",
@@ -973,28 +973,15 @@
       "probabilidad": 55
     },
     {
-      "codigo": "2013-2244-COT26",
-      "org": "UNIVERSIDAD ARTURO PRAT",
-      "titulo": "SERVICIO DE DESAYUNO DIA DE LA SECRETARIA",
-      "monto": 550000,
+      "codigo": "1057509-1116-COT26",
+      "org": "HOSPITAL CLINICO HERMINDA MARTIN",
+      "titulo": "TAPA DESECHABLE PARA JARRO TERMICO DESAYUNO TIPO ALADIN (PBA)",
+      "monto": 1100000,
       "dias": 0,
-      "cierre": "2026-11-28",
+      "cierre": "2026-11-29",
       "keyword": "DESAYUNO",
       "ofertas_actuales": 0,
-      "region": "Región de Tarapacá  ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "3517-277-COT26",
-      "org": "I MUNICIPALIDAD DE TRAIGUEN",
-      "titulo": "Alimentos Talleres de Cocina saludable del Programa Promoción de la Salud",
-      "monto": 340000,
-      "dias": 0,
-      "cierre": "2026-11-28",
-      "keyword": "SALUDABLE",
-      "ofertas_actuales": 0,
-      "region": "Región de la Araucanía ",
+      "region": "Región del Ñuble",
       "momento": "am",
       "probabilidad": 55
     },
@@ -1073,19 +1060,6 @@
       "keyword": "COFFEE",
       "ofertas_actuales": 1,
       "region": "Región de Atacama ",
-      "momento": "am",
-      "probabilidad": 50
-    },
-    {
-      "codigo": "5586-3361-COT26",
-      "org": "UNIVERSIDAD DE LA FRONTERA",
-      "titulo": "J/T ATENCIÓN DE COFFE",
-      "monto": 475000,
-      "dias": 0,
-      "cierre": "2026-11-28",
-      "keyword": "COFFE",
-      "ofertas_actuales": 1,
-      "region": "Región de la Araucanía ",
       "momento": "am",
       "probabilidad": 50
     },
@@ -1311,19 +1285,6 @@
       "probabilidad": 45
     },
     {
-      "codigo": "2705-1972-COT26",
-      "org": "UNIVERSIDAD DEL BIO BIO",
-      "titulo": "SERVICIO DE COFFEE BREAK SC N° 6048",
-      "monto": 240000,
-      "dias": 0,
-      "cierre": "2026-11-28",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región del Ñuble",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
       "codigo": "949-253-COT26",
       "org": "Mineduc Administración III Región",
       "titulo": "COFFEE, para JORNADA REGIONAL DE DIFUSIÓN LE 21.778, SOL 03-172",
@@ -1389,19 +1350,6 @@
       "probabilidad": 45
     },
     {
-      "codigo": "2859-1606-COT26",
-      "org": "UNIVERSIDAD DE ATACAMA",
-      "titulo": "Servicio de Coffee break",
-      "monto": 400000,
-      "dias": 1,
-      "cierre": "2026-11-29",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 3,
-      "region": "Región de Atacama ",
-      "momento": "am",
-      "probabilidad": 42
-    },
-    {
       "codigo": "1591-184-COT26",
       "org": "Servicio Nacional de Turismo",
       "titulo": "COFFE BREAK PARA REUNION DE COORDINACIÓN MESA DE TURISMO INDIGENA, SAN PERDO DE ATACAMA, REGIÓN DE ANTOFAGASTA",
@@ -1415,14 +1363,14 @@
       "probabilidad": 42
     },
     {
-      "codigo": "1558-396-COT26",
-      "org": "SERVICIO DE SALUD ATACAMA HOSPITAL FLORENCIO VARGAS DIAZ",
-      "titulo": "Servicio de coffe break",
-      "monto": 280000,
+      "codigo": "2859-1606-COT26",
+      "org": "UNIVERSIDAD DE ATACAMA",
+      "titulo": "Servicio de Coffee break",
+      "monto": 400000,
       "dias": 0,
-      "cierre": "2026-11-28",
-      "keyword": "COFFE",
-      "ofertas_actuales": 1,
+      "cierre": "2026-11-29",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 3,
       "region": "Región de Atacama ",
       "momento": "am",
       "probabilidad": 40
