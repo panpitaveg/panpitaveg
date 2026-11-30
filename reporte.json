@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-11-30T01:54+00:00",
+  "generado": "2026-11-30T06:56+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -986,19 +986,6 @@
       "probabilidad": 49
     },
     {
-      "codigo": "2324-1289-COT26",
-      "org": "I MUNICIPALIDAD DE PUERTO MONTT",
-      "titulo": "ADQUISICION DE  MATERIAL DESECHABLE Y/O BIODEGRADABLE PARA  SERVICIO DE COFFEE EN LAS ACTIVIDADES DE LA MESA DE DIVERSIDAD SEXUAL Y DE GENERO 2026/ DIDECO ",
-      "monto": 250000,
-      "dias": 1,
-      "cierre": "2026-12-01",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región de los Lagos ",
-      "momento": "am",
-      "probabilidad": 47
-    },
-    {
       "codigo": "5416-1003-COT26",
       "org": "UNIVERSIDAD DE LA SERENA",
       "titulo": " COFFE PARA 40 PERSONAS",
@@ -1034,6 +1021,19 @@
       "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región de Arica y Parinacota",
+      "momento": "am",
+      "probabilidad": 45
+    },
+    {
+      "codigo": "2324-1289-COT26",
+      "org": "I MUNICIPALIDAD DE PUERTO MONTT",
+      "titulo": "ADQUISICION DE  MATERIAL DESECHABLE Y/O BIODEGRADABLE PARA  SERVICIO DE COFFEE EN LAS ACTIVIDADES DE LA MESA DE DIVERSIDAD SEXUAL Y DE GENERO 2026/ DIDECO ",
+      "monto": 250000,
+      "dias": 0,
+      "cierre": "2026-12-01",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región de los Lagos ",
       "momento": "am",
       "probabilidad": 45
     },
@@ -1081,19 +1081,6 @@
       "org": "Consejo de Rectores de las Universidades Chilenas",
       "titulo": "Servicio de Coffee Break para la Plenaria de Vicerrectores Académicos",
       "monto": 210000,
-      "dias": 0,
-      "cierre": "2026-11-30",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
-      "codigo": "578459-1010-COT26",
-      "org": "CORP MUNICIPAL DE ISLA DE MAIPO PARA L",
-      "titulo": "COFFEE BREAK - MEMO 672-4/2026 - PROGRAMA MAS SALUD COMUNIDAD - NANCY HERNANDEZ - CESFAM ISLA.",
-      "monto": 164761,
       "dias": 0,
       "cierre": "2026-11-30",
       "keyword": "COFFEE",
@@ -1205,19 +1192,6 @@
       "region": "Región del Maule ",
       "momento": "am",
       "probabilidad": 45
-    },
-    {
-      "codigo": "2859-1606-COT26",
-      "org": "UNIVERSIDAD DE ATACAMA",
-      "titulo": "Servicio de Coffee break",
-      "monto": 400000,
-      "dias": 0,
-      "cierre": "2026-11-29",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 3,
-      "region": "Región de Atacama ",
-      "momento": "am",
-      "probabilidad": 40
     },
     {
       "codigo": "1591-184-COT26",
