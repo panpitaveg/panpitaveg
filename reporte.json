@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-04T00:17+00:00",
+  "generado": "2026-12-04T08:44+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -102,19 +102,6 @@
       "probabilidad": 63
     },
     {
-      "codigo": "2281-2213-COT26",
-      "org": "I MUNICIPALIDAD VALDIVIA",
-      "titulo": "Servicio de Coffee Break – Hito de Cierre Programa Lazos 2026",
-      "monto": 500000,
-      "dias": 3,
-      "cierre": "2026-12-07",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región de Los Ríos",
-      "momento": "am",
-      "probabilidad": 61
-    },
-    {
       "codigo": "2371-519-COT26",
       "org": "ILUSTRE MUNICIPALIDAD DE CERRO NAVIA",
       "titulo": "S/P 505, EXPEDIENTE  19397, CONVENIO SERNAMEG PROGRAMA DE PREVENCIÓN DE LAS VIOLENCIAS DE GÉNERO, ADQUISICION INSUMOS PARA COFFEE REUNIONES ",
@@ -154,19 +141,6 @@
       "probabilidad": 61
     },
     {
-      "codigo": "1208110-28-COT26",
-      "org": "SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA NIÑEZ Y ADOLESCENCI",
-      "titulo": "Servicio de Banquetería, Coffee Break y Alimentación para todas las Unidades Operativas y Residencias de Administración Directa",
-      "monto": 7200000,
-      "dias": 3,
-      "cierre": "2026-12-07",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región de Magallanes y de la Antártica",
-      "momento": "am",
-      "probabilidad": 61
-    },
-    {
       "codigo": "929-226-COT26",
       "org": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
       "titulo": "SERVICIO DE COFFE BREAK CON CRITERIO SUSTENTABLE PARA 200 PERSONAS",
@@ -189,19 +163,6 @@
       "keyword": "COFFE",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 61
-    },
-    {
-      "codigo": "4733-577-COT26",
-      "org": "I MUNICIPALIDAD DE LAS GUAITECAS",
-      "titulo": "COFFE BIENESTAR",
-      "monto": 700000,
-      "dias": 3,
-      "cierre": "2026-12-07",
-      "keyword": "COFFE",
-      "ofertas_actuales": 0,
-      "region": "Región Aysén del General Carlos Ibáñez del Campo",
       "momento": "am",
       "probabilidad": 61
     },
@@ -323,19 +284,6 @@
       "probabilidad": 61
     },
     {
-      "codigo": "2460-1170-COT26",
-      "org": "I MUNICIPALIDAD DE PROVIDENCIA",
-      "titulo": "Toldos y Quitasoles para Café Pque. Balmaceda. SBC 969",
-      "monto": 3400000,
-      "dias": 3,
-      "cierre": "2026-12-07",
-      "keyword": "CAFÉ",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 61
-    },
-    {
       "codigo": "2460-1168-COT26",
       "org": "I MUNICIPALIDAD DE PROVIDENCIA",
       "titulo": "Atriles de Madera para Café Pque. Balmaceda. SBC 969",
@@ -358,6 +306,32 @@
       "keyword": "CAFÉ",
       "ofertas_actuales": 0,
       "region": "Región de Valparaíso ",
+      "momento": "am",
+      "probabilidad": 61
+    },
+    {
+      "codigo": "2422-829-COT26",
+      "org": "I MUNICIPALIDAD DE PUENTE ALTO",
+      "titulo": "SOL. DE ADQ. N° 946289, SERVICIO DE CATERING",
+      "monto": 564705,
+      "dias": 3,
+      "cierre": "2026-12-07",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 61
+    },
+    {
+      "codigo": "1058339-885-COT26",
+      "org": "ILUSTRE MUNICIPALIDAD DE HUARA",
+      "titulo": "Servicio catering cierra programa 4 a 7",
+      "monto": 700000,
+      "dias": 3,
+      "cierre": "2026-12-07",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región de Tarapacá  ",
       "momento": "am",
       "probabilidad": 61
     },
@@ -440,19 +414,6 @@
       "probabilidad": 61
     },
     {
-      "codigo": "1444-17-COT26",
-      "org": "FONDO DE SOLIDARIDAD E INVERSION SOCIAL",
-      "titulo": "Servicio de cafetería Jornada Programa Habitabilidad",
-      "monto": 500000,
-      "dias": 3,
-      "cierre": "2026-12-07",
-      "keyword": "CAFETERÍA",
-      "ofertas_actuales": 0,
-      "region": "Región del Libertador General Bernardo O´Higgins",
-      "momento": "am",
-      "probabilidad": 61
-    },
-    {
       "codigo": "546437-303-COT26",
       "org": "FUND NACIONAL DE ORQUESTAS JUVENILES E INFANTILES DE CHILE",
       "titulo": "Insumos de cafetería bodega FOJI (C. Seguel)",
@@ -492,17 +453,69 @@
       "probabilidad": 61
     },
     {
-      "codigo": "2446-1225-COT26",
-      "org": "I MUNICIPALIDAD DE COQUIMBO",
-      "titulo": "SERVICIO DE  COFFE PARA 50 PERSONAS  Fecha: 16 de diciembre 2026  Horario: 16:00 aprox.  Lugar: Centro  Cultural Palace  Dirección: calle  Aldunate NO 599, Coquimbo   SERVICIO POR PERSONA:",
+      "codigo": "2281-2213-COT26",
+      "org": "I MUNICIPALIDAD VALDIVIA",
+      "titulo": "Servicio de Coffee Break – Hito de Cierre Programa Lazos 2026",
       "monto": 500000,
-      "dias": 1,
-      "cierre": "2026-12-05",
+      "dias": 2,
+      "cierre": "2026-12-07",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región de Los Ríos",
+      "momento": "am",
+      "probabilidad": 59
+    },
+    {
+      "codigo": "1208110-28-COT26",
+      "org": "SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA NIÑEZ Y ADOLESCENCI",
+      "titulo": "Servicio de Banquetería, Coffee Break y Alimentación para todas las Unidades Operativas y Residencias de Administración Directa",
+      "monto": 7200000,
+      "dias": 2,
+      "cierre": "2026-12-07",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región de Magallanes y de la Antártica",
+      "momento": "am",
+      "probabilidad": 59
+    },
+    {
+      "codigo": "4733-577-COT26",
+      "org": "I MUNICIPALIDAD DE LAS GUAITECAS",
+      "titulo": "COFFE BIENESTAR",
+      "monto": 700000,
+      "dias": 2,
+      "cierre": "2026-12-07",
       "keyword": "COFFE",
       "ofertas_actuales": 0,
-      "region": "Región de Coquimbo ",
+      "region": "Región Aysén del General Carlos Ibáñez del Campo",
       "momento": "am",
-      "probabilidad": 57
+      "probabilidad": 59
+    },
+    {
+      "codigo": "2460-1170-COT26",
+      "org": "I MUNICIPALIDAD DE PROVIDENCIA",
+      "titulo": "Toldos y Quitasoles para Café Pque. Balmaceda. SBC 969",
+      "monto": 3400000,
+      "dias": 2,
+      "cierre": "2026-12-07",
+      "keyword": "CAFÉ",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 59
+    },
+    {
+      "codigo": "1444-17-COT26",
+      "org": "FONDO DE SOLIDARIDAD E INVERSION SOCIAL",
+      "titulo": "Servicio de cafetería Jornada Programa Habitabilidad",
+      "monto": 500000,
+      "dias": 2,
+      "cierre": "2026-12-07",
+      "keyword": "CAFETERÍA",
+      "ofertas_actuales": 0,
+      "region": "Región del Libertador General Bernardo O´Higgins",
+      "momento": "am",
+      "probabilidad": 59
     },
     {
       "codigo": "918434-411-COT26",
@@ -843,6 +856,19 @@
       "probabilidad": 55
     },
     {
+      "codigo": "2446-1225-COT26",
+      "org": "I MUNICIPALIDAD DE COQUIMBO",
+      "titulo": "SERVICIO DE  COFFE PARA 50 PERSONAS  Fecha: 16 de diciembre 2026  Horario: 16:00 aprox.  Lugar: Centro  Cultural Palace  Dirección: calle  Aldunate NO 599, Coquimbo   SERVICIO POR PERSONA:",
+      "monto": 500000,
+      "dias": 0,
+      "cierre": "2026-12-05",
+      "keyword": "COFFE",
+      "ofertas_actuales": 0,
+      "region": "Región de Coquimbo ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
       "codigo": "2297-1624-COT26",
       "org": "I MUNICIPALIDAD DE OSORNO",
       "titulo": "SERVICIO DE COFFE BREAK PARA 25 PERSONAS SEGUN EETT",
@@ -1008,6 +1034,97 @@
       "keyword": "CAFÉ",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "709603-83-COT26",
+      "org": "SUPERINTENDENCIA DE EDUCACION ESCOLAR",
+      "titulo": "Servicio de Café para Jornada de Encargados Regionales División de Comunicaciones y Denuncias",
+      "monto": 1734000,
+      "dias": 0,
+      "cierre": "2026-12-04",
+      "keyword": "CAFÉ",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "2731-1342-COT26",
+      "org": "I MUNICIPALIDAD DE PENAFLOR",
+      "titulo": "DIDECO_SERVICIO DE CATERING",
+      "monto": 2000000,
+      "dias": 0,
+      "cierre": "2026-12-04",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "652-402-COT26",
+      "org": "SERVICIO DE SALUD ARAUCO",
+      "titulo": "SERVICIO DE CATERING CEREMONIA DE RECONOCIMIENTO PARA JUBILADOS DEL SSA.",
+      "monto": 714000,
+      "dias": 0,
+      "cierre": "2026-12-04",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región del Biobío ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "867990-1037-COT26",
+      "org": "UNIVERSIDAD DE SANTIAGO DE CHILE",
+      "titulo": "CDP 95742 CC 102_ Servicio de Catering.",
+      "monto": 1200000,
+      "dias": 0,
+      "cierre": "2026-12-04",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "3885-414-COT26",
+      "org": "I MUNICIPALIDAD DE PICA",
+      "titulo": "CATERING NAVIDAD BARRIO NUEVO OASIS",
+      "monto": 1000000,
+      "dias": 0,
+      "cierre": "2026-12-04",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región de Tarapacá  ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "1367960-204-COT26",
+      "org": "CORPORACION CULTURAL Y DE TURISMO MUNICIPAL DE PELARCO",
+      "titulo": "Servicio de catering artistas para el Dia Sábado 5 de diciembre  ANIVERSARO 135 AÑOS PELARCO 2026",
+      "monto": 1300000,
+      "dias": 0,
+      "cierre": "2026-12-04",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región del Maule ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "3506-924-COT26",
+      "org": "I MUNICIPALIDAD DE TOCOPILLA",
+      "titulo": "ALCALDIA, S/P Nº871 (CATERING PROTOCOLAR MOSAICOS MADRE DEL VIENTO)",
+      "monto": 1000000,
+      "dias": 0,
+      "cierre": "2026-12-04",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región de Antofagasta ",
       "momento": "am",
       "probabilidad": 55
     },
@@ -1376,6 +1493,19 @@
       "probabilidad": 51
     },
     {
+      "codigo": "2737-840-COT26",
+      "org": "I MUNICIPALIDAD DE SAN FELIPE",
+      "titulo": "CATERING ",
+      "monto": 250000,
+      "dias": 3,
+      "cierre": "2026-12-07",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región de Valparaíso ",
+      "momento": "am",
+      "probabilidad": 51
+    },
+    {
       "codigo": "1078625-9-COT26",
       "org": "SEREMI BIOBIO FONDOS EXTRAPRESUPUESTARIOS",
       "titulo": "Servicio de banqueteria para Ceremonia de Entrega de Títulos ",
@@ -1400,19 +1530,6 @@
       "region": "Región de Antofagasta ",
       "momento": "am",
       "probabilidad": 50
-    },
-    {
-      "codigo": "3699-216-COT26",
-      "org": "I MUNICIPALIDAD DE PUMANQUE",
-      "titulo": "Servicio de Banqueteria para Malón de Bienvenida a nuevos integrantes Programa Vínculos Versión 20",
-      "monto": 105953,
-      "dias": 1,
-      "cierre": "2026-12-05",
-      "keyword": "BANQUETERIA",
-      "ofertas_actuales": 0,
-      "region": "Región del Libertador General Bernardo O´Higgins",
-      "momento": "am",
-      "probabilidad": 47
     },
     {
       "codigo": "1106245-206-COT26",
@@ -1450,19 +1567,6 @@
       "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región de los Lagos ",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
-      "codigo": "949-266-COT26",
-      "org": "Mineduc Administración III Región",
-      "titulo": "Coffee y Almuerzo en Copiapó, para JORNADA DE DIFUSIÓN LEY 21.778, SOL 03-172",
-      "monto": 1550000,
-      "dias": 0,
-      "cierre": "2026-12-04",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 2,
-      "region": "Región de Atacama ",
       "momento": "am",
       "probabilidad": 45
     },
@@ -1532,6 +1636,19 @@
       "probabilidad": 45
     },
     {
+      "codigo": "4407-454-COT26",
+      "org": "I MUNICIPALIDAD DE LUMACO",
+      "titulo": "Servicio de catering para actividad del Programa Plan Araucania",
+      "monto": 200000,
+      "dias": 0,
+      "cierre": "2026-12-04",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región de la Araucanía ",
+      "momento": "am",
+      "probabilidad": 45
+    },
+    {
       "codigo": "4328-1378-COT26",
       "org": "I MUNICIPALIDAD DE NIQUEN",
       "titulo": "LA MUNICIPALIDAD DE ÑIQUEN REQUIERE SERVICIO DE COCTEL PARA EL DIA 15-12-2026",
@@ -1541,6 +1658,19 @@
       "keyword": "COCTEL",
       "ofertas_actuales": 0,
       "region": "Región del Ñuble",
+      "momento": "am",
+      "probabilidad": 45
+    },
+    {
+      "codigo": "3699-216-COT26",
+      "org": "I MUNICIPALIDAD DE PUMANQUE",
+      "titulo": "Servicio de Banqueteria para Malón de Bienvenida a nuevos integrantes Programa Vínculos Versión 20",
+      "monto": 105953,
+      "dias": 0,
+      "cierre": "2026-12-05",
+      "keyword": "BANQUETERIA",
+      "ofertas_actuales": 0,
+      "region": "Región del Libertador General Bernardo O´Higgins",
       "momento": "am",
       "probabilidad": 45
     },
