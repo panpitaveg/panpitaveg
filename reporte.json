@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-05T02:48+00:00",
+  "generado": "2026-12-05T06:40+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -1593,19 +1593,6 @@
       "keyword": "COFFE",
       "ofertas_actuales": 0,
       "region": "Región de Tarapacá  ",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
-      "codigo": "3699-216-COT26",
-      "org": "I MUNICIPALIDAD DE PUMANQUE",
-      "titulo": "Servicio de Banqueteria para Malón de Bienvenida a nuevos integrantes Programa Vínculos Versión 20",
-      "monto": 105953,
-      "dias": 0,
-      "cierre": "2026-12-05",
-      "keyword": "BANQUETERIA",
-      "ofertas_actuales": 0,
-      "region": "Región del Libertador General Bernardo O´Higgins",
       "momento": "am",
       "probabilidad": 45
     },
