@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-05T19:57+00:00",
+  "generado": "2026-12-06T01:34+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -180,19 +180,6 @@
       "probabilidad": 61
     },
     {
-      "codigo": "2371-519-COT26",
-      "org": "ILUSTRE MUNICIPALIDAD DE CERRO NAVIA",
-      "titulo": "S/P 505, EXPEDIENTE  19397, CONVENIO SERNAMEG PROGRAMA DE PREVENCIÓN DE LAS VIOLENCIAS DE GÉNERO, ADQUISICION INSUMOS PARA COFFEE REUNIONES ",
-      "monto": 650000,
-      "dias": 2,
-      "cierre": "2026-12-07",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 59
-    },
-    {
       "codigo": "2274-114-COT26",
       "org": "I MUNICIPALIDAD DE LA PINTANA",
       "titulo": "“Adquisición de alimentos e insumos de cafetería, materiales de oficina y artículos de aseo para ADD de capacitación de Salud.” EXP. 19587 C.A. 72",
@@ -258,19 +245,6 @@
       "probabilidad": 57
     },
     {
-      "codigo": "740-81-COT26",
-      "org": "INSTITUTO DE DESARROLLO AGROPECUARIO",
-      "titulo": "SERVICIO DE COCTELERÍA Y COFFEE – PREMIACIÓN AÑOS DE SERVICIO INDAP MAULE",
-      "monto": 800000,
-      "dias": 1,
-      "cierre": "2026-12-06",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región del Maule ",
-      "momento": "am",
-      "probabilidad": 57
-    },
-    {
       "codigo": "5416-1065-COT26",
       "org": "UNIVERSIDAD DE LA SERENA",
       "titulo": "Servicio de coffee ",
@@ -306,6 +280,19 @@
       "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región de Los Ríos",
+      "momento": "am",
+      "probabilidad": 57
+    },
+    {
+      "codigo": "2371-519-COT26",
+      "org": "ILUSTRE MUNICIPALIDAD DE CERRO NAVIA",
+      "titulo": "S/P 505, EXPEDIENTE  19397, CONVENIO SERNAMEG PROGRAMA DE PREVENCIÓN DE LAS VIOLENCIAS DE GÉNERO, ADQUISICION INSUMOS PARA COFFEE REUNIONES ",
+      "monto": 650000,
+      "dias": 1,
+      "cierre": "2026-12-07",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 57
     },
@@ -986,12 +973,25 @@
       "probabilidad": 57
     },
     {
+      "codigo": "740-81-COT26",
+      "org": "INSTITUTO DE DESARROLLO AGROPECUARIO",
+      "titulo": "SERVICIO DE COCTELERÍA Y COFFEE – PREMIACIÓN AÑOS DE SERVICIO INDAP MAULE",
+      "monto": 800000,
+      "dias": 0,
+      "cierre": "2026-12-06",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región del Maule ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
       "codigo": "1523828-73-COT26",
       "org": "CORPORACION REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGION COQUIMBO",
       "titulo": "ARRIENDO SALON, SERVICIO DE COFFEE y ALIMENTACIÓN",
       "monto": 1300000,
       "dias": 0,
-      "cierre": "2026-12-05",
+      "cierre": "2026-12-06",
       "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región de Coquimbo ",
@@ -1038,25 +1038,12 @@
       "probabilidad": 55
     },
     {
-      "codigo": "434-826-COT26",
-      "org": "I MUNICIPALIDAD DE CAUQUENES",
-      "titulo": "COOFFE BREAK FORMULARIO 205 DIDECO",
-      "monto": 939000,
-      "dias": 0,
-      "cierre": "2026-12-05",
-      "keyword": "COOFFE",
-      "ofertas_actuales": 0,
-      "region": "Región del Maule ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "5586-3475-COT26",
       "org": "UNIVERSIDAD DE LA FRONTERA",
       "titulo": "J/T Servicio de Coctel",
       "monto": 720000,
       "dias": 0,
-      "cierre": "2026-12-05",
+      "cierre": "2026-12-06",
       "keyword": "COCTEL",
       "ofertas_actuales": 0,
       "region": "Región de la Araucanía ",
@@ -1064,15 +1051,15 @@
       "probabilidad": 55
     },
     {
-      "codigo": "1736-942-COT26",
-      "org": "I MUNICIPALIDAD DE LA COMUNA DE EL BOSQUE",
-      "titulo": "Servicio de coctel para Escuela de Mujeres Indígenas, FUSC N°921, DIDECO -  PUEBLOS ORIGINARIOS.",
-      "monto": 500000,
+      "codigo": "2920-244-COT26",
+      "org": "I MUNICIPALIDAD DE JUAN FERNANDEZ",
+      "titulo": " SERVICIO BANQUETERIA - FESTIVAL DE LA LANGOSTA 2026",
+      "monto": 1000000,
       "dias": 0,
-      "cierre": "2026-12-05",
-      "keyword": "COCTEL",
+      "cierre": "2026-12-06",
+      "keyword": "BANQUETERIA",
       "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
+      "region": "Región de Valparaíso ",
       "momento": "am",
       "probabilidad": 55
     },
@@ -1142,19 +1129,6 @@
       "probabilidad": 51
     },
     {
-      "codigo": "2324-1313-COT26",
-      "org": "I MUNICIPALIDAD DE PUERTO MONTT",
-      "titulo": "SERVICIO DE COFFE BREACK PARA EL CIERRE DE TRABAJO ANUAL DEL PROGRAMA COMUNITARIO DE SENDA PREVIENE PUERTO MONTT / DIRECCION DE SEGURIDAD PUBLICA – SEGURIDAD PUBLICA",
-      "monto": 483450,
-      "dias": 0,
-      "cierre": "2026-12-05",
-      "keyword": "COFFE",
-      "ofertas_actuales": 1,
-      "region": "Región de los Lagos ",
-      "momento": "am",
-      "probabilidad": 50
-    },
-    {
       "codigo": "3598-293-COT26",
       "org": "I MUNICIPALIDAD DE MARCHIGUE",
       "titulo": "COCTEL TERCERA MESA DE COORDINACION AMPLIADA USUARIOS PRODESAL",
@@ -1164,19 +1138,6 @@
       "keyword": "COCTEL",
       "ofertas_actuales": 1,
       "region": "Región del Libertador General Bernardo O´Higgins",
-      "momento": "am",
-      "probabilidad": 50
-    },
-    {
-      "codigo": "1393093-432-COT26",
-      "org": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE CHILOÉ",
-      "titulo": "ADQUISICION DE COCTEL CEREMONIA LICENCIATURA PUQUELDON ",
-      "monto": 2000000,
-      "dias": 0,
-      "cierre": "2026-12-05",
-      "keyword": "COCTEL",
-      "ofertas_actuales": 1,
-      "region": "Región de los Lagos ",
       "momento": "am",
       "probabilidad": 50
     },
@@ -1411,32 +1372,6 @@
       "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región del Biobío ",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
-      "codigo": "5586-3474-COT26",
-      "org": "UNIVERSIDAD DE LA FRONTERA",
-      "titulo": "J/T Servicio de Coffe en Pucón",
-      "monto": 210000,
-      "dias": 0,
-      "cierre": "2026-12-05",
-      "keyword": "COFFE",
-      "ofertas_actuales": 0,
-      "region": "Región de la Araucanía ",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
-      "codigo": "2013-2343-COT26",
-      "org": "UNIVERSIDAD ARTURO PRAT",
-      "titulo": "SERVICIO DE COFFE BREAK PARA 25 PAX 11/12",
-      "monto": 200000,
-      "dias": 0,
-      "cierre": "2026-12-05",
-      "keyword": "COFFE",
-      "ofertas_actuales": 0,
-      "region": "Región de Tarapacá  ",
       "momento": "am",
       "probabilidad": 45
     },
