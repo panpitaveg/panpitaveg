@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-06T01:34+00:00",
+  "generado": "2026-12-06T06:26+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -1064,19 +1064,6 @@
       "probabilidad": 55
     },
     {
-      "codigo": "5667-270-COT26",
-      "org": "SEREMI de Educación Arica y Parinacota",
-      "titulo": "Insumos de Cafetería y Hervidores; SC66; GRA",
-      "monto": 370000,
-      "dias": 0,
-      "cierre": "2026-12-05",
-      "keyword": "CAFETERÍA",
-      "ofertas_actuales": 0,
-      "region": "Región de Arica y Parinacota",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "918434-411-COT26",
       "org": "MINISTERIO DE LA MUJER Y LA EQUIDAD DE GÉNERO",
       "titulo": "D6887 Adquisición de Servicio de Coffe para Mesa de Mujeres Cuidadoras de la región del Biobío, Seremi del Bio Bio",
@@ -1361,19 +1348,6 @@
       "region": "Región del Libertador General Bernardo O´Higgins",
       "momento": "am",
       "probabilidad": 47
-    },
-    {
-      "codigo": "1873-57-COT26",
-      "org": "Servicio Nacional de Turismo",
-      "titulo": "“COFFEE PRESENTACIÓN DE DESEMPEÑO TURISMO INTERNO REGIÓN DEL BIOBÍO”",
-      "monto": 200000,
-      "dias": 0,
-      "cierre": "2026-12-05",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región del Biobío ",
-      "momento": "am",
-      "probabilidad": 45
     },
     {
       "codigo": "5586-3457-COT26",
