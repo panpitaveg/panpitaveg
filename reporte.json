@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-18T21:41+00:00",
+  "generado": "2026-12-19T01:03+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -23,6 +23,19 @@
   ],
   "dias_atras": 7,
   "licitaciones": [
+    {
+      "codigo": "707419-76-COT26",
+      "org": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ",
+      "titulo": "Coffee AM y PM Capacitación VMJ 2027 Fundacion Integra Valparaíso",
+      "monto": 3600000,
+      "dias": 4,
+      "cierre": "2026-12-23",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región de Valparaíso ",
+      "momento": "am",
+      "probabilidad": 63
+    },
     {
       "codigo": "585893-41-COT26",
       "org": "INSTITUTO DE DESARROLLO AGROPECUARIO",
