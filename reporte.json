@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-19T20:04+00:00",
+  "generado": "2026-12-19T23:45+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -115,6 +115,32 @@
       "probabilidad": 57
     },
     {
+      "codigo": "3599-112-COT26",
+      "org": "Departamento de Educación",
+      "titulo": "Subv. Normal - Servicio de recinto, estación de café y almuerzo jornada pedagógica Comunal",
+      "monto": 1200000,
+      "dias": 1,
+      "cierre": "2026-12-21",
+      "keyword": "CAFÉ",
+      "ofertas_actuales": 0,
+      "region": "Región del Ñuble",
+      "momento": "am",
+      "probabilidad": 57
+    },
+    {
+      "codigo": "2460-1216-COT26",
+      "org": "I MUNICIPALIDAD DE PROVIDENCIA",
+      "titulo": " Atriles de Madera para Café Pque. Balmaceda. SBC 969",
+      "monto": 530000,
+      "dias": 1,
+      "cierre": "2026-12-21",
+      "keyword": "CAFÉ",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 57
+    },
+    {
       "codigo": "4703-357-COT26",
       "org": "I MUNICIPALIDAD DE EL MONTE",
       "titulo": "COCTEL PARA CEREMONIA FINAL DE LOS CONSEJOS ESCOLARES, COLEGIOS MUNICIPALES, CON CARGO A EDUCACION",
@@ -154,15 +180,15 @@
       "probabilidad": 57
     },
     {
-      "codigo": "3632-193-COT26",
-      "org": "I MUNICIPALIDAD DE NOGALES",
-      "titulo": "SERVICIO COFFEE BREAK PROGRAMA MAS ADULTOS MAYORES AUTOVALENTES DESAM NOGALES.",
-      "monto": 1000000,
+      "codigo": "1501728-103-COT26",
+      "org": "Departamento de Salud Municipal",
+      "titulo": "SERVICIO DE COFFE BREAK - DIA DE LA ATENCION PRIMARIA DE SALUD ",
+      "monto": 1500000,
       "dias": 0,
-      "cierre": "2026-12-19",
-      "keyword": "COFFEE",
+      "cierre": "2026-12-20",
+      "keyword": "COFFE",
       "ofertas_actuales": 0,
-      "region": "Región de Valparaíso ",
+      "region": "Región del Libertador General Bernardo O´Higgins",
       "momento": "am",
       "probabilidad": 55
     },
@@ -185,7 +211,7 @@
       "titulo": "Servicio de arriendo de salón y servicio de desayuno.",
       "monto": 2900000,
       "dias": 0,
-      "cierre": "2026-12-19",
+      "cierre": "2026-12-20",
       "keyword": "DESAYUNO",
       "ofertas_actuales": 0,
       "region": "Región de Arica y Parinacota",
@@ -293,19 +319,6 @@
       "keyword": "DESAYUNO",
       "ofertas_actuales": 0,
       "region": "Región del Libertador General Bernardo O´Higgins",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
-      "codigo": "1500781-143-COT26",
-      "org": "CORPORACION MUNICIPAL DE DEPORTES, CULTURA, RECREACION Y FOMENTO DE HU",
-      "titulo": "Servicio de 15 almuerzos tipo brunch para el Directorio",
-      "monto": 285000,
-      "dias": 0,
-      "cierre": "2026-12-19",
-      "keyword": "BRUNCH",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 45
     }
