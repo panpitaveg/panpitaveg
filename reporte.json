@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-19T01:03+00:00",
+  "generado": "2026-12-19T04:23+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -323,19 +323,6 @@
       "probabilidad": 52
     },
     {
-      "codigo": "2404-826-COT26",
-      "org": "I MUNICIPALIDAD DE IQUIQUE",
-      "titulo": "ADQ SERVICIO DE COCTEL.DIDECO PROGRAMA DE APOYO INTEGRAL AL ADULTO MAYOR, CONVOCATORIA 2025, VÍNCULOS V20",
-      "monto": 338000,
-      "dias": 0,
-      "cierre": "2026-12-18",
-      "keyword": "COCTEL",
-      "ofertas_actuales": 1,
-      "region": "Región de Tarapacá  ",
-      "momento": "am",
-      "probabilidad": 50
-    },
-    {
       "codigo": "2941-418-COT26",
       "org": "I MUNICIPALIDAD DE SAN PABLO",
       "titulo": "SERVICIO DE COFFE BREACK PARA 50 PERSONAS, PROGRAMA JEFAS DE HOGAR",
@@ -388,19 +375,6 @@
       "probabilidad": 49
     },
     {
-      "codigo": "4732-355-COT26",
-      "org": "I MUNICIPALIDAD DE CODEGUA",
-      "titulo": "Servicio de desayuno para actividad del Programa habitabilidad 2026.",
-      "monto": 290000,
-      "dias": 1,
-      "cierre": "2026-12-20",
-      "keyword": "DESAYUNO",
-      "ofertas_actuales": 0,
-      "region": "Región del Libertador General Bernardo O´Higgins",
-      "momento": "am",
-      "probabilidad": 47
-    },
-    {
       "codigo": "2380-2739-COT26",
       "org": "I MUNICIPALIDAD DE COPIAPO",
       "titulo": "SERVICIO DE COFFEE BREAK PARA 15 PERSONAS - SP - OS 157173 - G.A.C",
@@ -410,6 +384,19 @@
       "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región de Atacama ",
+      "momento": "am",
+      "probabilidad": 45
+    },
+    {
+      "codigo": "4732-355-COT26",
+      "org": "I MUNICIPALIDAD DE CODEGUA",
+      "titulo": "Servicio de desayuno para actividad del Programa habitabilidad 2026.",
+      "monto": 290000,
+      "dias": 0,
+      "cierre": "2026-12-20",
+      "keyword": "DESAYUNO",
+      "ofertas_actuales": 0,
+      "region": "Región del Libertador General Bernardo O´Higgins",
       "momento": "am",
       "probabilidad": 45
     },
