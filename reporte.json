@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-19T16:37+00:00",
+  "generado": "2026-12-19T20:04+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -115,32 +115,6 @@
       "probabilidad": 57
     },
     {
-      "codigo": "3599-112-COT26",
-      "org": "Departamento de Educación",
-      "titulo": "Subv. Normal - Servicio de recinto, estación de café y almuerzo jornada pedagógica Comunal",
-      "monto": 1200000,
-      "dias": 1,
-      "cierre": "2026-12-21",
-      "keyword": "CAFÉ",
-      "ofertas_actuales": 0,
-      "region": "Región del Ñuble",
-      "momento": "am",
-      "probabilidad": 57
-    },
-    {
-      "codigo": "2460-1216-COT26",
-      "org": "I MUNICIPALIDAD DE PROVIDENCIA",
-      "titulo": " Atriles de Madera para Café Pque. Balmaceda. SBC 969",
-      "monto": 530000,
-      "dias": 1,
-      "cierre": "2026-12-21",
-      "keyword": "CAFÉ",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 57
-    },
-    {
       "codigo": "4703-357-COT26",
       "org": "I MUNICIPALIDAD DE EL MONTE",
       "titulo": "COCTEL PARA CEREMONIA FINAL DE LOS CONSEJOS ESCOLARES, COLEGIOS MUNICIPALES, CON CARGO A EDUCACION",
@@ -193,38 +167,12 @@
       "probabilidad": 55
     },
     {
-      "codigo": "3953-280-COT26",
-      "org": "I MUNICIPALIDAD DE PERALILLO",
-      "titulo": "ADQ INSUMOS PARA COFFE BREAK ACTIVIDADES Y MESAS SECTORIALES, PROGRAMA PRODESAL PERALILLO",
-      "monto": 704432,
-      "dias": 0,
-      "cierre": "2026-12-19",
-      "keyword": "COFFE",
-      "ofertas_actuales": 0,
-      "region": "Región del Libertador General Bernardo O´Higgins",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "3826-433-COT26",
-      "org": "I MUNICIPALIDAD DE PADRE HURTADO",
-      "titulo": "COCTEL FIN DE AÑO ESTABLECIMIENTOS EDUCACIONALES",
-      "monto": 7280000,
-      "dias": 0,
-      "cierre": "2026-12-19",
-      "keyword": "COCTEL",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "3833-733-COT26",
       "org": "I MUNICIPALIDAD DE RIO BUENO",
       "titulo": "SERVICIO COCTEL-DEPTO. CULTURA",
       "monto": 340000,
       "dias": 0,
-      "cierre": "2026-12-19",
+      "cierre": "2026-12-20",
       "keyword": "COCTEL",
       "ofertas_actuales": 0,
       "region": "Región de Los Ríos",
@@ -328,7 +276,7 @@
       "titulo": "SERVICIO DE COFFEE BREAK PARA 15 PERSONAS - SP - OS 157173 - G.A.C",
       "monto": 200000,
       "dias": 0,
-      "cierre": "2026-12-19",
+      "cierre": "2026-12-20",
       "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región de Atacama ",
