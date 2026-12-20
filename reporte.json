@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-20T16:56+00:00",
+  "generado": "2026-12-20T20:29+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -50,19 +50,6 @@
       "probabilidad": 59
     },
     {
-      "codigo": "5178-6143-COT26",
-      "org": "UNIVERSIDAD DE CHILE",
-      "titulo": "570684/B5/SP 1083908/IZ  (SERVICIO DE COFFE Y ALMUERZO)",
-      "monto": 600000,
-      "dias": 1,
-      "cierre": "2026-12-21",
-      "keyword": "COFFE",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 57
-    },
-    {
       "codigo": "1251183-320-COT26",
       "org": "Corporación Municipal de Des.Social C de Tango",
       "titulo": "Servicio de Coffee Break saludable - Programa Más Adultos Mayores Autovalentes (28 de diciembre)",
@@ -85,6 +72,19 @@
       "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región del Maule ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "5178-6143-COT26",
+      "org": "UNIVERSIDAD DE CHILE",
+      "titulo": "570684/B5/SP 1083908/IZ  (SERVICIO DE COFFE Y ALMUERZO)",
+      "monto": 600000,
+      "dias": 0,
+      "cierre": "2026-12-21",
+      "keyword": "COFFE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 55
     },
@@ -180,19 +180,6 @@
       "probabilidad": 55
     },
     {
-      "codigo": "3833-733-COT26",
-      "org": "I MUNICIPALIDAD DE RIO BUENO",
-      "titulo": "SERVICIO COCTEL-DEPTO. CULTURA",
-      "monto": 340000,
-      "dias": 0,
-      "cierre": "2026-12-20",
-      "keyword": "COCTEL",
-      "ofertas_actuales": 0,
-      "region": "Región de Los Ríos",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "5420-187-COT26",
       "org": "GOBIERNO REGIONAL DE ARICA-PARINACOTA",
       "titulo": "Servicio de arriendo de salón y servicio de desayuno.",
@@ -243,19 +230,6 @@
       "region": "Región del Ñuble",
       "momento": "am",
       "probabilidad": 50
-    },
-    {
-      "codigo": "2380-2739-COT26",
-      "org": "I MUNICIPALIDAD DE COPIAPO",
-      "titulo": "SERVICIO DE COFFEE BREAK PARA 15 PERSONAS - SP - OS 157173 - G.A.C",
-      "monto": 200000,
-      "dias": 0,
-      "cierre": "2026-12-20",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región de Atacama ",
-      "momento": "am",
-      "probabilidad": 45
     },
     {
       "codigo": "2941-418-COT26",
