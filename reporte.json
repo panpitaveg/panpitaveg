@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-19T23:45+00:00",
+  "generado": "2026-12-20T04:04+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -72,6 +72,19 @@
       "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región del Maule ",
+      "momento": "am",
+      "probabilidad": 57
+    },
+    {
+      "codigo": "5178-6143-COT26",
+      "org": "UNIVERSIDAD DE CHILE",
+      "titulo": "570684/B5/SP 1083908/IZ  (SERVICIO DE COFFE Y ALMUERZO)",
+      "monto": 600000,
+      "dias": 1,
+      "cierre": "2026-12-21",
+      "keyword": "COFFE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 57
     },
