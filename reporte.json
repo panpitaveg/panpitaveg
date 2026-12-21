@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-20T20:29+00:00",
+  "generado": "2026-12-21T00:14+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -89,19 +89,6 @@
       "probabilidad": 55
     },
     {
-      "codigo": "1501728-103-COT26",
-      "org": "Departamento de Salud Municipal",
-      "titulo": "SERVICIO DE COFFE BREAK - DIA DE LA ATENCION PRIMARIA DE SALUD ",
-      "monto": 1500000,
-      "dias": 0,
-      "cierre": "2026-12-20",
-      "keyword": "COFFE",
-      "ofertas_actuales": 0,
-      "region": "Región del Libertador General Bernardo O´Higgins",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "2926-317-COT26",
       "org": "I MUNICIPALIDAD DE CHANARAL",
       "titulo": "COFFE BREAK PARAPROGRAMAS MAIS POSRTA  RURAL EL SALADO",
@@ -141,32 +128,6 @@
       "probabilidad": 55
     },
     {
-      "codigo": "3599-112-COT26",
-      "org": "Departamento de Educación",
-      "titulo": "Subv. Normal - Servicio de recinto, estación de café y almuerzo jornada pedagógica Comunal",
-      "monto": 1200000,
-      "dias": 0,
-      "cierre": "2026-12-21",
-      "keyword": "CAFÉ",
-      "ofertas_actuales": 0,
-      "region": "Región del Ñuble",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "2460-1216-COT26",
-      "org": "I MUNICIPALIDAD DE PROVIDENCIA",
-      "titulo": " Atriles de Madera para Café Pque. Balmaceda. SBC 969",
-      "monto": 530000,
-      "dias": 0,
-      "cierre": "2026-12-21",
-      "keyword": "CAFÉ",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "4703-357-COT26",
       "org": "I MUNICIPALIDAD DE EL MONTE",
       "titulo": "COCTEL PARA CEREMONIA FINAL DE LOS CONSEJOS ESCOLARES, COLEGIOS MUNICIPALES, CON CARGO A EDUCACION",
@@ -176,19 +137,6 @@
       "keyword": "COCTEL",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "5420-187-COT26",
-      "org": "GOBIERNO REGIONAL DE ARICA-PARINACOTA",
-      "titulo": "Servicio de arriendo de salón y servicio de desayuno.",
-      "monto": 2900000,
-      "dias": 0,
-      "cierre": "2026-12-20",
-      "keyword": "DESAYUNO",
-      "ofertas_actuales": 0,
-      "region": "Región de Arica y Parinacota",
       "momento": "am",
       "probabilidad": 55
     },
