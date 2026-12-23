@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-23T18:45+00:00",
+  "generado": "2026-12-23T23:41+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -63,19 +63,6 @@
       "probabilidad": 63
     },
     {
-      "codigo": "4291-2145-COT26",
-      "org": "UNIVERSIDAD DE ANTOFAGASTA",
-      "titulo": "SERVICIO COFFEE BREAK PREMIUM",
-      "monto": 3000000,
-      "dias": 4,
-      "cierre": "2026-12-27",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región de Antofagasta ",
-      "momento": "am",
-      "probabilidad": 63
-    },
-    {
       "codigo": "1137153-71-COT26",
       "org": "UNIVERSIDAD DE CHILE",
       "titulo": "2 servicios Coffee + Brunch 5 enero 2027",
@@ -89,30 +76,69 @@
       "probabilidad": 63
     },
     {
-      "codigo": "1500781-148-COT26",
-      "org": "CORPORACION MUNICIPAL DE DEPORTES, CULTURA, RECREACION Y FOMENTO DE HU",
-      "titulo": "Adquisición de elementos técnicos para Café literario.",
-      "monto": 2211020,
+      "codigo": "4291-2145-COT26",
+      "org": "UNIVERSIDAD DE ANTOFAGASTA",
+      "titulo": "SERVICIO COFFEE BREAK PREMIUM",
+      "monto": 3000000,
+      "dias": 3,
+      "cierre": "2026-12-27",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región de Antofagasta ",
+      "momento": "am",
+      "probabilidad": 61
+    },
+    {
+      "codigo": "4700-19-COT26",
+      "org": "BIENESTAR DEL CONSEJO DE DEFENSA DEL ESTADO",
+      "titulo": "Productos para la Cafetería del Consejo de Defensa del Estado",
+      "monto": 1769000,
       "dias": 2,
       "cierre": "2026-12-26",
-      "keyword": "CAFÉ",
+      "keyword": "CAFETERÍA",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 59
     },
     {
-      "codigo": "697202-140-COT26",
-      "org": "MINISTERIO PUBLICO",
-      "titulo": "Servicio de coffee break para Fiscalía Regional de Valparaíso",
-      "monto": 1000000,
-      "dias": 0,
-      "cierre": "2026-12-23",
-      "keyword": "COFFEE",
+      "codigo": "5212-58-COT26",
+      "org": "UNIVERSIDAD DE VALPARAISO",
+      "titulo": "Insumos de cafetería VGI",
+      "monto": 420000,
+      "dias": 2,
+      "cierre": "2026-12-26",
+      "keyword": "CAFETERÍA",
       "ofertas_actuales": 0,
       "region": "Región de Valparaíso ",
       "momento": "am",
-      "probabilidad": 55
+      "probabilidad": 59
+    },
+    {
+      "codigo": "4127-164-COT26",
+      "org": "SUBSECRETARIA DE REDES ASISTENCIALES",
+      "titulo": "GABSRA. SERVICIO DE PRODUCCIÓN, CON APOYO AUDIOVISUAL, STREAMING Y CAFETERÍA, PARA JORNADA INDICADORES RED ASISTENCIAL",
+      "monto": 7280200,
+      "dias": 2,
+      "cierre": "2026-12-26",
+      "keyword": "CAFETERÍA",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 59
+    },
+    {
+      "codigo": "2460-1242-COT26",
+      "org": "I MUNICIPALIDAD DE PROVIDENCIA",
+      "titulo": "Servicio de reparación del cielo de la Cafetería Municipal",
+      "monto": 2170000,
+      "dias": 2,
+      "cierre": "2026-12-26",
+      "keyword": "CAFETERÍA",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 59
     },
     {
       "codigo": "3244-459-COT26",
@@ -167,19 +193,6 @@
       "probabilidad": 55
     },
     {
-      "codigo": "3343-303-COT26",
-      "org": "I MUNICIPALIDAD DE OLMUE",
-      "titulo": "SERVICIO DE ARRIENDO DE SALON MÁS COFFE BREAK ",
-      "monto": 900000,
-      "dias": 0,
-      "cierre": "2026-12-23",
-      "keyword": "COFFE",
-      "ofertas_actuales": 0,
-      "region": "Región de Valparaíso ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "697057-193-COT26",
       "org": "MINISTERIO PUBLICO",
       "titulo": "Coffe break lunes 28Diciembre",
@@ -193,19 +206,6 @@
       "probabilidad": 55
     },
     {
-      "codigo": "3615-253-COT26",
-      "org": "ILUSTRE MINICIPALIDAD DE COMBARBALA",
-      "titulo": "SERVICIO DE ALIMENTACIÓN Y COFFE BREAK PARA UTP DAEM",
-      "monto": 1500000,
-      "dias": 0,
-      "cierre": "2026-12-23",
-      "keyword": "COFFE",
-      "ofertas_actuales": 0,
-      "region": "Región de Coquimbo ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "2328-1562-COT26",
       "org": "I MUNICIPALIDAD DE PUERTO MONTT",
       "titulo": "SERVICIO DE COFFE BREACK PROGRAMA 4 A 7 ESCUELA PABLO NERUDA DEPENDIENTE DEL DAEM DE PUERTO MONTT",
@@ -215,32 +215,6 @@
       "keyword": "COFFE",
       "ofertas_actuales": 0,
       "region": "Región de los Lagos ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "4127-163-COT26",
-      "org": "SUBSECRETARIA DE REDES ASISTENCIALES",
-      "titulo": "GABSRA. SERVICIO DE CAFÉ PARA REUNIÓN INFORMATIVA POR HOSPITAL SAN LUIS DE BUIN-PAINE",
-      "monto": 300000,
-      "dias": 0,
-      "cierre": "2026-12-24",
-      "keyword": "CAFÉ",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "4127-162-COT26",
-      "org": "SUBSECRETARIA DE REDES ASISTENCIALES",
-      "titulo": "GABSRA. SERVICIO DE CAFÉ TIPO BRUNCH PARA PRESENTACIÓN DE PLAN DE INVERSIONES",
-      "monto": 350000,
-      "dias": 0,
-      "cierre": "2026-12-24",
-      "keyword": "CAFÉ",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 55
     },
@@ -267,19 +241,6 @@
       "keyword": "COCTEL",
       "ofertas_actuales": 0,
       "region": "Región de los Lagos ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "4075-207-COT26",
-      "org": "Ilustre Municipalidad de Yumbel - Depto. Salud",
-      "titulo": "COMPRA DE SERVICIO DE COCTEL POR PROGRAMA AIDIA ",
-      "monto": 1500000,
-      "dias": 0,
-      "cierre": "2026-12-23",
-      "keyword": "COCTEL",
-      "ofertas_actuales": 0,
-      "region": "Región del Biobío ",
       "momento": "am",
       "probabilidad": 55
     },
@@ -336,41 +297,28 @@
       "probabilidad": 55
     },
     {
-      "codigo": "4174-181-COT26",
-      "org": "I MUNICIPALIDAD DE QUIRIHUE",
-      "titulo": "SERVICIO DE BANQUETERIA PARA CENA DE FIN DE AÑO – SERVICIO",
-      "monto": 2900000,
+      "codigo": "5066-333-COT26",
+      "org": "I MUNICIPALIDAD DE PITRUFQUEN",
+      "titulo": "SERVICIO DE ALOJAMIENTO Y DESAYUNO PARA LA PRESENTACIÓN DE LA BANDA SMALL BAND DEL ORFEÓN DE CARABINEROS DE CHILE, COMUNA DE PITRUFQUÉN",
+      "monto": 534870,
       "dias": 0,
-      "cierre": "2026-12-23",
-      "keyword": "BANQUETERIA",
+      "cierre": "2026-12-24",
+      "keyword": "DESAYUNO",
       "ofertas_actuales": 0,
-      "region": "Región del Ñuble",
+      "region": "Región de la Araucanía ",
       "momento": "am",
       "probabilidad": 55
     },
     {
-      "codigo": "5485-1115-COT26",
-      "org": "UNIVERSIDAD DE CHILE",
-      "titulo": "Servicio de Brunch y Cafetería ",
-      "monto": 400000,
+      "codigo": "4127-162-COT26",
+      "org": "SUBSECRETARIA DE REDES ASISTENCIALES",
+      "titulo": "GABSRA. SERVICIO DE CAFÉ TIPO BRUNCH PARA PRESENTACIÓN DE PLAN DE INVERSIONES",
+      "monto": 350000,
       "dias": 0,
-      "cierre": "2026-12-23",
+      "cierre": "2026-12-24",
       "keyword": "BRUNCH",
       "ofertas_actuales": 0,
-      "region": "Región del Ñuble",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "3987-101-COT26",
-      "org": "MUNICIPALIDAD DE CORRAL",
-      "titulo": "INSUMOS CAFFEE BREAK",
-      "monto": 415000,
-      "dias": 0,
-      "cierre": "2026-12-23",
-      "keyword": "BREAK",
-      "ofertas_actuales": 0,
-      "region": "Región de Los Ríos",
+      "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 55
     },
@@ -386,6 +334,19 @@
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 53
+    },
+    {
+      "codigo": "2380-2754-COT26",
+      "org": "I MUNICIPALIDAD DE COPIAPO",
+      "titulo": "SERVICIO DE COFFEE BREAK PARA 15 PERSONAS - SP - OS 157173 - G.A.C",
+      "monto": 300000,
+      "dias": 0,
+      "cierre": "2026-12-24",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 1,
+      "region": "Región de Atacama ",
+      "momento": "am",
+      "probabilidad": 50
     },
     {
       "codigo": "3713-265-COT26",
@@ -414,38 +375,12 @@
       "probabilidad": 45
     },
     {
-      "codigo": "5178-6185-COT26",
-      "org": "UNIVERSIDAD DE CHILE",
-      "titulo": "SERVICIO DE COFFEE/SP 1085377/JL",
-      "monto": 290000,
-      "dias": 0,
-      "cierre": "2026-12-23",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
       "codigo": "824773-247-COT26",
       "org": "Universidad de Chile",
       "titulo": "COFFEE BREAK",
       "monto": 250000,
       "dias": 0,
       "cierre": "2026-12-24",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
-      "codigo": "5153-2312-COT26",
-      "org": "UNIVERSIDAD DE CHILE",
-      "titulo": "CML_ SERVICIO DE COFFEE BREAK MIE 6 DE ENERO 2027 MMNº938",
-      "monto": 88000,
-      "dias": 0,
-      "cierre": "2026-12-23",
       "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
@@ -490,32 +425,6 @@
       "region": "Región del Ñuble",
       "momento": "am",
       "probabilidad": 45
-    },
-    {
-      "codigo": "2036-495-COT26",
-      "org": "SERVICIO DE SALUD DE LA ARAUCANIA SUR HOSPITAL LONCOCHE",
-      "titulo": "Compra Servicio de Cofee Break para Capacitación para Funcionarios de Hospital Loncoche ",
-      "monto": 260000,
-      "dias": 0,
-      "cierre": "2026-12-23",
-      "keyword": "BREAK",
-      "ofertas_actuales": 0,
-      "region": "Región de la Araucanía ",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
-      "codigo": "2460-1216-COT26",
-      "org": "I MUNICIPALIDAD DE PROVIDENCIA",
-      "titulo": " Atriles de Madera para Café Pque. Balmaceda. SBC 969",
-      "monto": 530000,
-      "dias": 4,
-      "cierre": "2026-12-28",
-      "keyword": "CAFÉ",
-      "ofertas_actuales": 6,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 33
     }
   ]
 }
