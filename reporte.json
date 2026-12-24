@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-23T23:41+00:00",
+  "generado": "2026-12-24T05:20+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -35,6 +35,19 @@
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 75
+    },
+    {
+      "codigo": "2460-1230-COT26",
+      "org": "I MUNICIPALIDAD DE PROVIDENCIA",
+      "titulo": "Exhibidores, mesas y otros para Café Pque. Balmaceda. SBC 969",
+      "monto": 2610000,
+      "dias": 5,
+      "cierre": "2026-12-29",
+      "keyword": "CAFÉ",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 65
     },
     {
       "codigo": "707424-53-COT26",
@@ -87,6 +100,19 @@
       "region": "Región de Antofagasta ",
       "momento": "am",
       "probabilidad": 61
+    },
+    {
+      "codigo": "1500781-148-COT26",
+      "org": "CORPORACION MUNICIPAL DE DEPORTES, CULTURA, RECREACION Y FOMENTO DE HU",
+      "titulo": "Adquisición de elementos técnicos para Café literario.",
+      "monto": 2211020,
+      "dias": 2,
+      "cierre": "2026-12-26",
+      "keyword": "CAFÉ",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 59
     },
     {
       "codigo": "4700-19-COT26",
@@ -219,6 +245,32 @@
       "probabilidad": 55
     },
     {
+      "codigo": "4127-163-COT26",
+      "org": "SUBSECRETARIA DE REDES ASISTENCIALES",
+      "titulo": "GABSRA. SERVICIO DE CAFÉ PARA REUNIÓN INFORMATIVA POR HOSPITAL SAN LUIS DE BUIN-PAINE",
+      "monto": 300000,
+      "dias": 0,
+      "cierre": "2026-12-24",
+      "keyword": "CAFÉ",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "4127-162-COT26",
+      "org": "SUBSECRETARIA DE REDES ASISTENCIALES",
+      "titulo": "GABSRA. SERVICIO DE CAFÉ TIPO BRUNCH PARA PRESENTACIÓN DE PLAN DE INVERSIONES",
+      "monto": 350000,
+      "dias": 0,
+      "cierre": "2026-12-24",
+      "keyword": "CAFÉ",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
       "codigo": "552975-496-COT26",
       "org": "CORP DE DESARROLLO SOCIAL DE PROVIDENCIA",
       "titulo": "CATERIN",
@@ -310,19 +362,6 @@
       "probabilidad": 55
     },
     {
-      "codigo": "4127-162-COT26",
-      "org": "SUBSECRETARIA DE REDES ASISTENCIALES",
-      "titulo": "GABSRA. SERVICIO DE CAFÉ TIPO BRUNCH PARA PRESENTACIÓN DE PLAN DE INVERSIONES",
-      "monto": 350000,
-      "dias": 0,
-      "cierre": "2026-12-24",
-      "keyword": "BRUNCH",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "5178-6194-COT26",
       "org": "UNIVERSIDAD DE CHILE",
       "titulo": "SERVICIO DE COFFE / SP 1085375 / NG ",
@@ -330,6 +369,19 @@
       "dias": 4,
       "cierre": "2026-12-28",
       "keyword": "COFFE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 53
+    },
+    {
+      "codigo": "2460-1237-COT26",
+      "org": "I MUNICIPALIDAD DE PROVIDENCIA",
+      "titulo": " Cajas Guarda llaves y Cajas metálicas para Café Pque. Balmaceda. SBC 969",
+      "monto": 64000,
+      "dias": 4,
+      "cierre": "2026-12-28",
+      "keyword": "CAFÉ",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
@@ -347,19 +399,6 @@
       "region": "Región de Atacama ",
       "momento": "am",
       "probabilidad": 50
-    },
-    {
-      "codigo": "3713-265-COT26",
-      "org": "I MUNICIPALIDAD DE LOS VILOS",
-      "titulo": "Alimentos para coffe break",
-      "monto": 335000,
-      "dias": 1,
-      "cierre": "2026-12-25",
-      "keyword": "COFFE",
-      "ofertas_actuales": 2,
-      "region": "Región de Coquimbo ",
-      "momento": "am",
-      "probabilidad": 47
     },
     {
       "codigo": "5178-6198-COT26",
@@ -384,6 +423,19 @@
       "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 45
+    },
+    {
+      "codigo": "3713-265-COT26",
+      "org": "I MUNICIPALIDAD DE LOS VILOS",
+      "titulo": "Alimentos para coffe break",
+      "monto": 335000,
+      "dias": 0,
+      "cierre": "2026-12-25",
+      "keyword": "COFFE",
+      "ofertas_actuales": 2,
+      "region": "Región de Coquimbo ",
       "momento": "am",
       "probabilidad": 45
     },
@@ -425,6 +477,19 @@
       "region": "Región del Ñuble",
       "momento": "am",
       "probabilidad": 45
+    },
+    {
+      "codigo": "2460-1216-COT26",
+      "org": "I MUNICIPALIDAD DE PROVIDENCIA",
+      "titulo": " Atriles de Madera para Café Pque. Balmaceda. SBC 969",
+      "monto": 530000,
+      "dias": 4,
+      "cierre": "2026-12-28",
+      "keyword": "CAFÉ",
+      "ofertas_actuales": 6,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 33
     }
   ]
 }
