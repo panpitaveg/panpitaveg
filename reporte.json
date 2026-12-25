@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-24T23:22+00:00",
+  "generado": "2026-12-25T05:02+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -24,6 +24,19 @@
   "dias_atras": 7,
   "licitaciones": [
     {
+      "codigo": "5543-74-COT26",
+      "org": "UNIVERSIDAD DE CHILE",
+      "titulo": "Servicios de Coffee Proyecto Ciencia e Innovación para el 2030 UCH eventos ENERO 2027",
+      "monto": 3900000,
+      "dias": 10,
+      "cierre": "2027-01-04",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 75
+    },
+    {
       "codigo": "2460-1230-COT26",
       "org": "I MUNICIPALIDAD DE PROVIDENCIA",
       "titulo": "Exhibidores, mesas y otros para Café Pque. Balmaceda. SBC 969",
@@ -35,6 +48,84 @@
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 63
+    },
+    {
+      "codigo": "1238111-151-COT26",
+      "org": "CORPORACION CULTURAL DE LA REINA",
+      "titulo": "SERVICIO DE DESAYUNO /COFFEE BREAK (35 PERSONAS) ",
+      "monto": 400000,
+      "dias": 3,
+      "cierre": "2026-12-28",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 61
+    },
+    {
+      "codigo": "1224957-838-COT26",
+      "org": "CORP MUNICIPAL DE DESARROLLO SOCIAL DE NUNOA",
+      "titulo": "COFFEE  EDUCACIÓN - 300120260085 ",
+      "monto": 714000,
+      "dias": 3,
+      "cierre": "2026-12-28",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 61
+    },
+    {
+      "codigo": "5178-6218-COT26",
+      "org": "UNIVERSIDAD DE CHILE",
+      "titulo": "SERVICIO DE COFFEE BREAK 07 DE ENERO/SP 1087236 KS",
+      "monto": 320000,
+      "dias": 3,
+      "cierre": "2026-12-28",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 61
+    },
+    {
+      "codigo": "707424-53-COT26",
+      "org": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ",
+      "titulo": "Servicio Coffee Break ",
+      "monto": 2224000,
+      "dias": 3,
+      "cierre": "2026-12-28",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región de Los Ríos",
+      "momento": "am",
+      "probabilidad": 61
+    },
+    {
+      "codigo": "1606-205-COT26",
+      "org": "AGENCIA CHILENA DE COOPERACION INTERNACIONAL PARA EL DESARROLLO",
+      "titulo": "E102RT9 SIC 15/300/2026 ARRIENDO DE SALÓN, COFFEE BREAK Y APOYO TÉCNICO – PMI CHILE.",
+      "monto": 6500000,
+      "dias": 3,
+      "cierre": "2026-12-28",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 61
+    },
+    {
+      "codigo": "1137153-71-COT26",
+      "org": "UNIVERSIDAD DE CHILE",
+      "titulo": "2 servicios Coffee + Brunch 5 enero 2027",
+      "monto": 3300000,
+      "dias": 3,
+      "cierre": "2026-12-28",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 61
     },
     {
       "codigo": "1305504-164-COT26",
@@ -115,32 +206,6 @@
       "probabilidad": 61
     },
     {
-      "codigo": "1238111-151-COT26",
-      "org": "CORPORACION CULTURAL DE LA REINA",
-      "titulo": "SERVICIO DE DESAYUNO /COFFEE BREAK (35 PERSONAS) ",
-      "monto": 400000,
-      "dias": 3,
-      "cierre": "2026-12-28",
-      "keyword": "DESAYUNO",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 61
-    },
-    {
-      "codigo": "1137153-71-COT26",
-      "org": "UNIVERSIDAD DE CHILE",
-      "titulo": "2 servicios Coffee + Brunch 5 enero 2027",
-      "monto": 3300000,
-      "dias": 3,
-      "cierre": "2026-12-28",
-      "keyword": "BRUNCH",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 61
-    },
-    {
       "codigo": "860729-28-COT26",
       "org": "SERVICIO DE SALUD ARAUCO",
       "titulo": "SERVICIO JORNADA SALUDABLE",
@@ -154,43 +219,17 @@
       "probabilidad": 61
     },
     {
-      "codigo": "5178-6218-COT26",
-      "org": "UNIVERSIDAD DE CHILE",
-      "titulo": "SERVICIO DE COFFEE BREAK 07 DE ENERO/SP 1087236 KS",
-      "monto": 320000,
-      "dias": 3,
-      "cierre": "2026-12-28",
-      "keyword": "BREAK",
+      "codigo": "1500781-151-COT26",
+      "org": "CORPORACION MUNICIPAL DE DEPORTES, CULTURA, RECREACION Y FOMENTO DE HU",
+      "titulo": "Servicio de coffee navideño para 550 personas – 28 de diciembre de 2026",
+      "monto": 7200000,
+      "dias": 2,
+      "cierre": "2026-12-27",
+      "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
-      "probabilidad": 61
-    },
-    {
-      "codigo": "707424-53-COT26",
-      "org": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ",
-      "titulo": "Servicio Coffee Break ",
-      "monto": 2224000,
-      "dias": 3,
-      "cierre": "2026-12-28",
-      "keyword": "BREAK",
-      "ofertas_actuales": 0,
-      "region": "Región de Los Ríos",
-      "momento": "am",
-      "probabilidad": 61
-    },
-    {
-      "codigo": "1606-205-COT26",
-      "org": "AGENCIA CHILENA DE COOPERACION INTERNACIONAL PARA EL DESARROLLO",
-      "titulo": "E102RT9 SIC 15/300/2026 ARRIENDO DE SALÓN, COFFEE BREAK Y APOYO TÉCNICO – PMI CHILE.",
-      "monto": 6500000,
-      "dias": 3,
-      "cierre": "2026-12-28",
-      "keyword": "BREAK",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 61
+      "probabilidad": 59
     },
     {
       "codigo": "4291-2145-COT26",
@@ -199,7 +238,7 @@
       "monto": 3000000,
       "dias": 2,
       "cierre": "2026-12-27",
-      "keyword": "BREAK",
+      "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región de Antofagasta ",
       "momento": "am",
@@ -297,6 +336,19 @@
       "probabilidad": 57
     },
     {
+      "codigo": "2680-408-COT26",
+      "org": "I MUNICIPALIDAD DE INDEPENDENCIA",
+      "titulo": "ADQUISICION SERVICIO DE COFFEE BREAK, SUBV GENERAL, PARA ESTABLECIMIENTOS",
+      "monto": 4641000,
+      "dias": 0,
+      "cierre": "2026-12-25",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
       "codigo": "4609-373-COT26",
       "org": "I MUNICIPALIDAD DE CHILE CHICO",
       "titulo": "SERVICIO DE COFFE",
@@ -336,17 +388,17 @@
       "probabilidad": 55
     },
     {
-      "codigo": "2680-408-COT26",
-      "org": "I MUNICIPALIDAD DE INDEPENDENCIA",
-      "titulo": "ADQUISICION SERVICIO DE COFFEE BREAK, SUBV GENERAL, PARA ESTABLECIMIENTOS",
-      "monto": 4641000,
-      "dias": 0,
-      "cierre": "2026-12-25",
-      "keyword": "BREAK",
+      "codigo": "5178-6226-COT26",
+      "org": "UNIVERSIDAD DE CHILE",
+      "titulo": "SERVICIO DE COFFEE/SP 1087138/JL",
+      "monto": 221000,
+      "dias": 3,
+      "cierre": "2026-12-28",
+      "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
-      "probabilidad": 55
+      "probabilidad": 51
     },
     {
       "codigo": "2467-922-COT26",
@@ -358,19 +410,6 @@
       "keyword": "COFFE",
       "ofertas_actuales": 0,
       "region": "Región del Ñuble",
-      "momento": "am",
-      "probabilidad": 51
-    },
-    {
-      "codigo": "5178-6226-COT26",
-      "org": "UNIVERSIDAD DE CHILE",
-      "titulo": "SERVICIO DE COFFEE/SP 1087138/JL",
-      "monto": 221000,
-      "dias": 3,
-      "cierre": "2026-12-28",
-      "keyword": "COFFE",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 51
     },
@@ -420,11 +459,24 @@
       "monto": 100000,
       "dias": 1,
       "cierre": "2026-12-26",
-      "keyword": "BREAK",
+      "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 47
+    },
+    {
+      "codigo": "5178-6198-COT26",
+      "org": "UNIVERSIDAD DE CHILE",
+      "titulo": "SERVICIO DE COFFEE BREAK/SP 1087042/JL",
+      "monto": 165000,
+      "dias": 0,
+      "cierre": "2026-12-25",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 45
     },
     {
       "codigo": "3713-265-COT26",
@@ -448,19 +500,6 @@
       "cierre": "2026-12-25",
       "keyword": "CATERIN",
       "ofertas_actuales": 2,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
-      "codigo": "5178-6198-COT26",
-      "org": "UNIVERSIDAD DE CHILE",
-      "titulo": "SERVICIO DE COFFEE BREAK/SP 1087042/JL",
-      "monto": 165000,
-      "dias": 0,
-      "cierre": "2026-12-25",
-      "keyword": "BREAK",
-      "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 45
