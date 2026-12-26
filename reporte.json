@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-26T17:26+00:00",
+  "generado": "2026-12-26T21:28+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -111,19 +111,6 @@
       "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 57
-    },
-    {
-      "codigo": "4291-2145-COT26",
-      "org": "UNIVERSIDAD DE ANTOFAGASTA",
-      "titulo": "SERVICIO COFFEE BREAK PREMIUM",
-      "monto": 3000000,
-      "dias": 1,
-      "cierre": "2026-12-27",
-      "keyword": "COFFEE",
-      "ofertas_actuales": 0,
-      "region": "Región de Antofagasta ",
       "momento": "am",
       "probabilidad": 57
     },
@@ -271,15 +258,15 @@
       "probabilidad": 55
     },
     {
-      "codigo": "5212-58-COT26",
-      "org": "UNIVERSIDAD DE VALPARAISO",
-      "titulo": "Insumos de cafetería VGI",
-      "monto": 420000,
+      "codigo": "4291-2145-COT26",
+      "org": "UNIVERSIDAD DE ANTOFAGASTA",
+      "titulo": "SERVICIO COFFEE BREAK PREMIUM",
+      "monto": 3000000,
       "dias": 0,
-      "cierre": "2026-12-26",
-      "keyword": "CAFETERÍA",
+      "cierre": "2026-12-27",
+      "keyword": "COFFEE",
       "ofertas_actuales": 0,
-      "region": "Región de Valparaíso ",
+      "region": "Región de Antofagasta ",
       "momento": "am",
       "probabilidad": 55
     },
