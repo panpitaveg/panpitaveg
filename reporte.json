@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-27T17:52+00:00",
+  "generado": "2026-12-27T21:56+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -193,32 +193,6 @@
       "probabilidad": 55
     },
     {
-      "codigo": "752-274-COT26",
-      "org": "GOBIERNO REGIONAL DECIMA REGION LOS LAGOS",
-      "titulo": "Servicio de desayuno con salón privado en la ciudad de Castro",
-      "monto": 600000,
-      "dias": 0,
-      "cierre": "2026-12-28",
-      "keyword": "DESAYUNO",
-      "ofertas_actuales": 0,
-      "region": "Región de los Lagos ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "752-273-COT26",
-      "org": "GOBIERNO REGIONAL DECIMA REGION LOS LAGOS",
-      "titulo": "Servicio de desayuno con salón privado en la ciudad de Osorno",
-      "monto": 750000,
-      "dias": 0,
-      "cierre": "2026-12-28",
-      "keyword": "DESAYUNO",
-      "ofertas_actuales": 0,
-      "region": "Región de los Lagos ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "5603-254-COT26",
       "org": "UNIVERSIDAD DE CHILE",
       "titulo": "(Dirvex) Pantallas LED Desayuno postulantes destacados 2027",
@@ -258,6 +232,19 @@
       "probabilidad": 55
     },
     {
+      "codigo": "752-274-COT26",
+      "org": "GOBIERNO REGIONAL DECIMA REGION LOS LAGOS",
+      "titulo": "Servicio de desayuno con salón privado en la ciudad de Castro",
+      "monto": 600000,
+      "dias": 1,
+      "cierre": "2026-12-29",
+      "keyword": "DESAYUNO",
+      "ofertas_actuales": 1,
+      "region": "Región de los Lagos ",
+      "momento": "am",
+      "probabilidad": 52
+    },
+    {
       "codigo": "2288-905-COT26",
       "org": "I MUNICIPALIDAD DE CANELA",
       "titulo": "SERVICIO DE COFEE BREAK ACTIVIDAD DIA MARTES 29/12",
@@ -269,6 +256,19 @@
       "region": "Región de Coquimbo ",
       "momento": "am",
       "probabilidad": 50
+    },
+    {
+      "codigo": "752-273-COT26",
+      "org": "GOBIERNO REGIONAL DECIMA REGION LOS LAGOS",
+      "titulo": "Servicio de desayuno con salón privado en la ciudad de Osorno",
+      "monto": 750000,
+      "dias": 1,
+      "cierre": "2026-12-29",
+      "keyword": "DESAYUNO",
+      "ofertas_actuales": 2,
+      "region": "Región de los Lagos ",
+      "momento": "am",
+      "probabilidad": 47
     },
     {
       "codigo": "5178-6226-COT26",
