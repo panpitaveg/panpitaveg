@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-30T01:14+00:00",
+  "generado": "2026-12-30T05:29+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -24,6 +24,19 @@
   "dias_atras": 7,
   "licitaciones": [
     {
+      "codigo": "5543-78-COT26",
+      "org": "UNIVERSIDAD DE CHILE",
+      "titulo": "Servicios de Catering y Boxlunch para III Congreso de Ciencia, Tecnología, Conocimiento e Innovación con Enfoque de Género",
+      "monto": 2908869,
+      "dias": 6,
+      "cierre": "2027-01-05",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 67
+    },
+    {
       "codigo": "1271436-77-COT26",
       "org": "FUNDACION TEATRO MUNICIPAL DE LAS CONDES",
       "titulo": "Servicio de Coffe Break para Jornada Docente Palco Educativo ",
@@ -33,6 +46,19 @@
       "keyword": "COFFE",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 65
+    },
+    {
+      "codigo": "1491978-97-COT26",
+      "org": "Instituto Nacional de Litio y Salares",
+      "titulo": "Servicio de catering – Segundo aniversario INLiSa (19 de enero de 2027)",
+      "monto": 3000000,
+      "dias": 5,
+      "cierre": "2027-01-04",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región de Antofagasta ",
       "momento": "am",
       "probabilidad": 65
     },
@@ -96,6 +122,45 @@
       "dias": 0,
       "cierre": "2026-12-30",
       "keyword": "CAFÉ",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "1389488-1613-COT26",
+      "org": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE LOS ÁLAMOS",
+      "titulo": "SERVICIO DE CATERING CONFERENCIA DIRECTORES 2027",
+      "monto": 4500000,
+      "dias": 0,
+      "cierre": "2026-12-30",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región del Maule ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "5526-87-COT26",
+      "org": "UNIVERSIDAD DE CHILE",
+      "titulo": "Catering, V Encuentro de Formadores de Matemáticas, FONDEF IT24I0115",
+      "monto": 3000000,
+      "dias": 0,
+      "cierre": "2026-12-30",
+      "keyword": "CATERING",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "5067-3341-COT26",
+      "org": "UNIVERSIDAD DE SANTIAGO DE CHILE",
+      "titulo": "Servicio de Catering 7 enero 25 personas",
+      "monto": 750000,
+      "dias": 0,
+      "cierre": "2026-12-30",
+      "keyword": "CATERING",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
