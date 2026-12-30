@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-29T19:43+00:00",
+  "generado": "2026-12-30T01:14+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -24,6 +24,19 @@
   "dias_atras": 7,
   "licitaciones": [
     {
+      "codigo": "1271436-77-COT26",
+      "org": "FUNDACION TEATRO MUNICIPAL DE LAS CONDES",
+      "titulo": "Servicio de Coffe Break para Jornada Docente Palco Educativo ",
+      "monto": 600000,
+      "dias": 5,
+      "cierre": "2027-01-04",
+      "keyword": "COFFE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 65
+    },
+    {
       "codigo": "3863-194-COT26",
       "org": "I MUNICIPALIDAD DE SANTA CRUZ",
       "titulo": "SERVICIO DE DESAYUNO ALUMNOS PAES, PPTO EDUCACION",
@@ -43,11 +56,63 @@
       "monto": 1800000,
       "dias": 1,
       "cierre": "2026-12-31",
-      "keyword": "BREAK",
+      "keyword": "COFFEE",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 57
+    },
+    {
+      "codigo": "1480121-40-COT26",
+      "org": "MUNICIPALIDAD DE VITACURA",
+      "titulo": "PTR 652. SERVICIO DE COFFEE BREAK PARA 180 PERSONAS. PARA ACTIVIDAD MUNICIPAL EL 08 DE ENERO DE 2027; 11: OO HORAS, EN AVDA. BICENTENARIO 3800. DETALLE EN BASES. DEBE ANEXAR CON PROPUESTA DE SERVICIO.",
+      "monto": 1300000,
+      "dias": 0,
+      "cierre": "2026-12-30",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "5178-6252-COT26",
+      "org": "UNIVERSIDAD DE CHILE",
+      "titulo": "SERVICIO DE COFFEE/ SP 1087285 DS",
+      "monto": 522000,
+      "dias": 0,
+      "cierre": "2026-12-30",
+      "keyword": "COFFEE",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "5067-3336-COT26",
+      "org": "UNIVERSIDAD DE SANTIAGO DE CHILE",
+      "titulo": "Sol. 95926 cc 124, VIME Servicio de Café para el 06-01-2027",
+      "monto": 564325,
+      "dias": 0,
+      "cierre": "2026-12-30",
+      "keyword": "CAFÉ",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "3477-723-COT26",
+      "org": "I MUNICIPALIDAD DE VILCUN",
+      "titulo": "SERVICIO DE BANQUETERIA PARA LLEVAR A CABO EL PROGRAMA \"DESAYUNO PARA PUNTAJES DESTACADOS PAES 2026\"",
+      "monto": 500000,
+      "dias": 0,
+      "cierre": "2026-12-30",
+      "keyword": "BANQUETERIA",
+      "ofertas_actuales": 0,
+      "region": "Región de la Araucanía ",
+      "momento": "am",
+      "probabilidad": 55
     },
     {
       "codigo": "5067-3343-COT26",
@@ -63,17 +128,17 @@
       "probabilidad": 55
     },
     {
-      "codigo": "1480121-40-COT26",
-      "org": "MUNICIPALIDAD DE VITACURA",
-      "titulo": "PTR 652. SERVICIO DE COFFEE BREAK PARA 180 PERSONAS. PARA ACTIVIDAD MUNICIPAL EL 08 DE ENERO DE 2027; 11: OO HORAS, EN AVDA. BICENTENARIO 3800. DETALLE EN BASES. DEBE ANEXAR CON PROPUESTA DE SERVICIO.",
-      "monto": 1300000,
+      "codigo": "1382-437-COT26",
+      "org": "CONSULTORIO MIRAFLORES",
+      "titulo": "Servicio de Banqueteria y Coffee para programa Mapuche - Oficina Amuldungun del C. Miraflores",
+      "monto": 210000,
       "dias": 0,
       "cierre": "2026-12-30",
-      "keyword": "BREAK",
+      "keyword": "COFFEE",
       "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
+      "region": "Región de la Araucanía ",
       "momento": "am",
-      "probabilidad": 55
+      "probabilidad": 45
     },
     {
       "codigo": "2467-930-COT26",
@@ -85,19 +150,6 @@
       "keyword": "COFFE",
       "ofertas_actuales": 0,
       "region": "Región del Ñuble",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
-      "codigo": "1382-437-COT26",
-      "org": "CONSULTORIO MIRAFLORES",
-      "titulo": "Servicio de Banqueteria y Coffee para programa Mapuche - Oficina Amuldungun del C. Miraflores",
-      "monto": 210000,
-      "dias": 0,
-      "cierre": "2026-12-30",
-      "keyword": "BANQUETERIA",
-      "ofertas_actuales": 0,
-      "region": "Región de la Araucanía ",
       "momento": "am",
       "probabilidad": 45
     },
@@ -121,7 +173,7 @@
       "monto": 165000,
       "dias": 0,
       "cierre": "2026-12-30",
-      "keyword": "BREAK",
+      "keyword": "COFFEE",
       "ofertas_actuales": 2,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
@@ -134,7 +186,7 @@
       "monto": 221000,
       "dias": 2,
       "cierre": "2027-01-01",
-      "keyword": "COFFE",
+      "keyword": "COFFEE",
       "ofertas_actuales": 4,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
