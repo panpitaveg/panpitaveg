@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-30T19:09+00:00",
+  "generado": "2026-12-31T00:55+00:00",
   "keywords": [
     "COFFEE",
     "COFFE",
@@ -102,15 +102,15 @@
       "probabilidad": 55
     },
     {
-      "codigo": "3477-723-COT26",
-      "org": "I MUNICIPALIDAD DE VILCUN",
-      "titulo": "SERVICIO DE BANQUETERIA PARA LLEVAR A CABO EL PROGRAMA \"DESAYUNO PARA PUNTAJES DESTACADOS PAES 2026\"",
+      "codigo": "696750-97-COT26",
+      "org": "MINISTERIO PUBLICO",
+      "titulo": "Servicio de alojamiento con desayuno en Valdivia para 2 pasajeros ",
       "monto": 500000,
       "dias": 0,
-      "cierre": "2026-12-30",
-      "keyword": "BANQUETERIA",
+      "cierre": "2026-12-31",
+      "keyword": "DESAYUNO",
       "ofertas_actuales": 0,
-      "region": "Región de la Araucanía ",
+      "region": "Región de Los Ríos",
       "momento": "am",
       "probabilidad": 55
     },
@@ -154,6 +154,19 @@
       "probabilidad": 55
     },
     {
+      "codigo": "1077499-86-COT26",
+      "org": "SERVICIO DE SALUD TARAPACÁ",
+      "titulo": "SERVICIO DE COFFEE BREAK PROGRAMA GORE LE 2 – FR 2026-1834",
+      "monto": 1381590,
+      "dias": 0,
+      "cierre": "2026-12-31",
+      "keyword": "BREAK",
+      "ofertas_actuales": 0,
+      "region": "Región de Tarapacá  ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
       "codigo": "1375761-433-COT26",
       "org": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA VALLE DIGUILLÍN",
       "titulo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE VALLE DIGUILLIN REQUIERES DE INSUMOS PARA COFFEE BREAK",
@@ -178,6 +191,19 @@
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 55
+    },
+    {
+      "codigo": "5178-6307-COT26",
+      "org": "UNIVERSIDAD DE CHILE",
+      "titulo": " SERVICIO DE COFFEE BREAK/SP 1087042/JL",
+      "monto": 165000,
+      "dias": 4,
+      "cierre": "2027-01-04",
+      "keyword": "BREAK",
+      "ofertas_actuales": 0,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 53
     },
     {
       "codigo": "5178-6226-COT26",
